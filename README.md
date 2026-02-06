@@ -1,4 +1,4 @@
-# Restaurant-Performance-Customer-Insights
+# Restaurant-Performance-Analysis
 Data analysis of restaurant performance and customer insights using Python and Power BI
 
 # 🍽️ Restaurant Performance & Customer Insights
