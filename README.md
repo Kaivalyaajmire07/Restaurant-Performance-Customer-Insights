@@ -1,8 +1,7 @@
 # Restaurant-Performance-Analysis
 Data analysis of restaurant performance and customer insights using Python and Power BI
 
-# 🍽️ Restaurant Performance & Customer Insights
-
+# 🍽️ Restaurant Performance Analysis
 ## Overview
 This project was completed by me as part of a **Data Science Internship at Cognifyz Technologies**.  
 The goal of this project is to analyze restaurant data to understand **restaurant performance**, **customer preferences**, and **business insights** using data science techniques.
